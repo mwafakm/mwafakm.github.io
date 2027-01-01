@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mwafak Ali Al-Mustafa — Cyber Security Engineer | Digital Forensics</title>
+<meta name="description" content="Cyber Security Engineer specializing in Digital Forensics, Incident Response, penetration testing and SOC monitoring. Tools, labs, reports and certificates.">
+<style>
+  :root{--bg:#02060a;--panel:rgba(6,20,28,.82);--green:#00ff9d;--cyan:#00e5ff;--violet:#7c4dff;--text:#e8fff5;--muted:#9fd8c9}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{background:var(--bg);color:var(--text);font-family:Verdana,Arial,sans-serif;overflow-x:hidden}
+  #matrix{position:fixed;inset:0;z-index:0;opacity:.5}
+  .wrap{position:relative;z-index:1;max-width:1080px;margin:0 auto;padding:0 20px 70px}
+  nav{display:flex;justify-content:space-between;align-items:center;padding:20px 0;font-family:monospace}
+  nav .logo{color:var(--green);letter-spacing:2px}
+  nav a{color:var(--muted);text-decoration:none;margin-left:18px}
+  nav a:hover{color:var(--cyan)}
+  .hero{display:grid;grid-template-columns:1.5fr 1fr;gap:30px;align-items:center;padding:56px 0 30px}
+  .kicker{font-family:monospace;color:var(--green);letter-spacing:4px;margin-bottom:14px}
+  h1{font-size:clamp(34px,5.4vw,58px);line-height:1.08;background:linear-gradient(90deg,var(--green),var(--cyan),var(--violet));-webkit-background-clip:text;background-clip:text;color:transparent}
+  .role{font-size:clamp(20px,3vw,30px);font-weight:bold;margin:16px 0 6px}
+  .sub{font-family:monospace;color:var(--cyan);font-size:17px}
+  .about{color:var(--muted);line-height:1.75;margin-top:20px;max-width:620px}
+  .cta{margin-top:26px;display:flex;gap:14px;flex-wrap:wrap}
+  .btn{padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:bold;border:1px solid var(--cyan);color:var(--cyan);transition:.25s}
+  .btn.solid{background:var(--green);color:#02120a;border-color:var(--green)}
+  .btn:hover{transform:translateY(-2px);box-shadow:0 0 22px rgba(0,229,255,.45)}
+  .scanbox{position:relative;background:var(--panel);border:1px solid rgba(0,229,255,.45);border-radius:18px;padding:18px;text-align:center}
+  .scanbox canvas{max-width:100%}
+  .scanlabel{font-family:monospace;color:var(--green);letter-spacing:3px;font-size:13px;margin-top:8px}
+  .term{background:rgba(0,0,0,.62);border:1px solid rgba(0,255,157,.45);border-radius:12px;padding:18px 20px;font-family:monospace;font-size:15px;line-height:1.9;margin:34px 0}
+  .term .g{color:var(--green)}.term .c{color:var(--cyan)}.term .y{color:#ffd740}
+  .cursor{display:inline-block;width:10px;height:17px;background:var(--green);vertical-align:-3px;animation:blink 1s steps(1) infinite}
+  @keyframes blink{50%{opacity:0}}
+  h2{font-size:28px;margin:52px 0 20px}
+  h2 span{color:var(--green);font-family:monospace}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+  .card{background:var(--panel);border:1px solid rgba(0,229,255,.3);border-radius:14px;padding:22px;transition:.25s}
+  .card:hover{transform:translateY(-4px);border-color:var(--green);box-shadow:0 0 26px rgba(0,255,157,.25)}
+  .card h3{margin-bottom:10px;font-size:19px}
+  .card p{color:var(--muted);line-height:1.65;font-size:15px}
+  .card a{color:var(--cyan);text-decoration:none;font-family:monospace;font-size:14px}
+  .tags{display:flex;flex-wrap:wrap;gap:10px}
+  .tag{font-family:monospace;font-size:14px;padding:8px 14px;border:1px solid rgba(0,255,157,.5);border-radius:999px;color:var(--green)}
+  footer{margin-top:64px;text-align:center;color:var(--muted);font-family:monospace;line-height:2}
+  footer a{color:var(--cyan);text-decoration:none}
+  @media(max-width:820px){.hero{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<canvas id="matrix"></canvas>
+<div class="wrap">
+  <nav>
+    <div class="logo">MWAFAKM://SECURITY-OPS</div>
+    <div>
+      <a href="#projects">Projects</a><a href="#labs">Labs</a>
+      <a href="#education">Education</a><a href="#contact">Contact</a>
+    </div>
+  </nav>
+
+  <section class="hero">
+    <div>
+      <div class="kicker">// IDENTITY VERIFIED</div>
+      <h1>Mwafak Ali<br>Al-Mustafa</h1>
+      <div class="role">Cyber Security Engineer</div>
+      <div class="sub">Digital Forensics · Incident Response · Pentest</div>
+      <p class="about">I investigate digital evidence, hunt intrusions in logs, and build
+      my own security tools. Every claim here links to working code, a documented lab,
+      or a verifiable credential. <strong>Evidence first, conclusions second.</strong></p>
+      <div class="cta">
+        <a class="btn solid" href="https://github.com/mwafakm">GitHub Profile</a>
+        <a class="btn" href="https://flixvar.com">FlixVar</a>
+        <a class="btn" href="https://github.com/mwafakm/mwafakm/blob/main/CV.md">CV</a>
+      </div>
+    </div>
+    <div class="scanbox">
+      <canvas id="fingerprint" width="360" height="380"></canvas>
+      <div class="scanlabel">EVIDENCE · INTEGRITY · CHAIN OF CUSTODY</div>
+    </div>
+  </section>
+
+  <div class="term" id="term"></div>
+
+  <h2 id="projects"><span>01.</span> Featured Projects</h2>
+  <div class="grid">
+    <div class="card"><h3>🔍 DF Toolkit</h3>
+      <p>Dependency-free Python CLI for forensics: multi-algorithm hashing, file
+      metadata, and directory timelines. Unit-tested, read-only by design.</p>
+      <p><a href="https://github.com/mwafakm/tool-df-toolkit">github.com/mwafakm/tool-df-toolkit →</a></p></div>
+    <div class="card"><h3>📜 Log Analyzer</h3>
+      <p>Hunts brute-force attacks in Linux auth logs and flags the critical lead:
+      a successful login from an attacking IP. Unit-tested.</p>
+      <p><a href="https://github.com/mwafakm/tool-log-analyzer">github.com/mwafakm/tool-log-analyzer →</a></p></div>
+    <div class="card"><h3>🐍 Python Projects</h3>
+      <p>Python foundations and practice builds: OOP, data structures, loops,
+      and small programs.</p>
+      <p><a href="https://github.com/mwafakm/python-learning">github.com/mwafakm/python-learning →</a></p></div>
+  </div>
+
+  <h2 id="labs"><span>02.</span> Labs &amp; Reports</h2>
+  <div class="grid">
+    <div class="card"><h3>📡 SOC Home Lab</h3>
+      <p>Wazuh monitoring a segmented VMware network — attacker, monitored
+      endpoints, and a disposable target. Architecture, deployment notes,
+      Sigma detection rules, and investigation reports.</p>
+      <p><a href="https://github.com/mwafakm/lab-soc-homelab">github.com/mwafakm/lab-soc-homelab →</a></p></div>
+    <div class="card"><h3>🛡️ What I Do</h3>
+      <p>Digital forensics, incident response, authorized penetration testing in
+      isolated labs, SOC detection engineering, security tooling, and web/app
+      development through FlixVar.</p>
+      <p><a href="https://flixvar.com">flixvar.com →</a></p></div>
+  </div>
+
+  <h2><span>03.</span> Core Skills</h2>
+  <div class="tags">
+    <span class="tag">Digital Forensics</span><span class="tag">Incident Response</span>
+    <span class="tag">Penetration Testing</span><span class="tag">SOC / Wazuh</span>
+    <span class="tag">Sigma Rules</span><span class="tag">OSINT</span>
+    <span class="tag">Networking</span><span class="tag">Python</span>
+    <span class="tag">Bash</span><span class="tag">Linux</span>
+    <span class="tag">Windows</span><span class="tag">JavaScript</span>
+    <span class="tag">SQL</span><span class="tag">VMware</span><span class="tag">Git</span>
+  </div>
+
+  <h2 id="education"><span>04.</span> Education &amp; Certificates</h2>
+  <div class="grid">
+    <div class="card"><h3>🎓 BAIT — ISDN</h3>
+      <p>Bachelor in Information Technology, Information Systems and Data
+      Networks specialization, SVU.</p></div>
+    <div class="card"><h3>📜 Verified Certificates</h3>
+      <p>Certificates are published only after completion is confirmed, with
+      issuer and verification details.</p>
+      <p><a href="https://github.com/mwafakm/certificates">github.com/mwafakm/certificates →</a></p></div>
+    <div class="card"><h3>🗣️ Languages</h3>
+      <p>Arabic — native.<br>English — professional working proficiency.</p></div>
+  </div>
+
+  <footer id="contact">
+    <div>Build → Detect → Investigate → Prove → Repeat</div>
+    <div>
+      <a href="https://github.com/mwafakm">GitHub</a> ·
+      <a href="https://flixvar.com">FlixVar</a> ·
+      <a href="https://github.com/mwafakm/mwafakm/blob/main/CV.md">CV</a>
+    </div>
+    <div>© Mwafak Ali Al-Mustafa</div>
+  </footer>
+</div>
+
+<script>
+// ---- Matrix code rain ----
+const mc = document.getElementById('matrix'), mx = mc.getContext('2d');
+let cols, drops;
+function sizeMatrix(){
+  mc.width = innerWidth; mc.height = innerHeight;
+  cols = Math.floor(mc.width / 18);
+  drops = Array.from({length: cols}, () => Math.random() * -60);
+}
+sizeMatrix(); addEventListener('resize', sizeMatrix);
+const glyphs = '01<>/\\{}[]#$%*+=;:ABCDEFabcdef';
+setInterval(() => {
+  mx.fillStyle = 'rgba(2,6,10,0.14)'; mx.fillRect(0, 0, mc.width, mc.height);
+  mx.font = '15px monospace';
+  for (let i = 0; i < cols; i++) {
+    const ch = glyphs[Math.floor(Math.random() * glyphs.length)];
+    mx.fillStyle = Math.random() > 0.92 ? '#c8ffe9' : '#00c853';
+    mx.fillText(ch, i * 18, drops[i] * 18);
+    if (drops[i] * 18 > mc.height && Math.random() > 0.976) drops[i] = 0;
+    drops[i]++;
+  }
+}, 50);
+
+// ---- Animated fingerprint with scanning line ----
+const fc = document.getElementById('fingerprint'), fx = fc.getContext('2d');
+function drawFingerprint(t){
+  fx.clearRect(0, 0, 360, 380);
+  const cx = 180, cy = 185;
+  for (let i = 0; i < 10; i++) {
+    const r = 16 + i * 14;
+    const pulse = 0.55 + 0.45 * Math.sin(t / 700 + i * 0.7);
+    fx.beginPath();
+    fx.strokeStyle = `rgba(0,229,255,${(0.95 - i * 0.07) * pulse})`;
+    fx.lineWidth = 3.4; fx.lineCap = 'round';
+    fx.ellipse(cx, cy, r, r * 1.18, 0, Math.PI * 0.72 + i * 0.05, Math.PI * 2.18 - i * 0.03);
+    fx.stroke();
+  }
+  fx.beginPath(); fx.fillStyle = '#00ff9d';
+  fx.arc(cx, cy, 5 + Math.sin(t / 300) * 1.6, 0, Math.PI * 2); fx.fill();
+  const scanY = 30 + (Math.sin(t / 1100) * 0.5 + 0.5) * 310;
+  const grad = fx.createLinearGradient(0, scanY - 26, 0, scanY);
+  grad.addColorStop(0, 'rgba(0,255,157,0)'); grad.addColorStop(1, 'rgba(0,255,157,0.20)');
+  fx.fillStyle = grad; fx.fillRect(28, scanY - 26, 304, 26);
+  fx.fillStyle = '#00ff9d'; fx.fillRect(28, scanY, 304, 3);
+  fx.beginPath(); fx.strokeStyle = 'rgba(0,229,255,0.4)'; fx.setLineDash([6, 10]);
+  fx.lineDashOffset = -t / 40;
+  fx.arc(cx, cy, 168, 0, Math.PI * 2); fx.stroke(); fx.setLineDash([]);
+  requestAnimationFrame(drawFingerprint);
+}
+requestAnimationFrame(drawFingerprint);
+
+// ---- Typing terminal ----
+const lines = [
+  ['g', '$ whoami'],
+  ['', 'mwafak — cyber security engineer, digital forensics'],
+  ['g', '$ df-toolkit hash evidence.img --algo sha256'],
+  ['c', 'integrity: VERIFIED'],
+  ['g', '$ log-analyzer auth.log'],
+  ['y', 'ALERT: brute-force source detected -> investigating'],
+  ['g', '$ status'],
+  ['c', 'SOC monitoring · IR ready · DF lab online'],
+];
+const term = document.getElementById('term');
+let li = 0, ci = 0, html = '';
+function type(){
+  if (li >= lines.length) { term.innerHTML = html + '<span class="cursor"></span>'; return; }
+  const [cls, text] = lines[li];
+  ci++;
+  term.innerHTML = html + `<span class="${cls}">${text.slice(0, ci)}</span><span class="cursor"></span>`;
+  if (ci >= text.length) { html += `<span class="${cls}">${text}</span><br>`; li++; ci = 0; setTimeout(type, 420); }
+  else setTimeout(type, 26);
+}
+type();
+</script>
+</body>
+</html>
